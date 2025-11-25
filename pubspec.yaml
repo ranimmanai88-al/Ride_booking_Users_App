@@ -1,0 +1,51 @@
+name: users_app_final
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.9.2 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  uuid: ^4.2.1
+  google_maps_flutter: ^2.5.0
+  geolocator: ^11.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/users_app.jpg
+    - assets/images/marker_drivers.png
+    - assets/images/user_location_marker.png
+    - assets/images/2.png
+    - assets/images/pick.jpg
+
+    - assets/images/cars/
+
+
+  fonts:
+    - family: Montserrat-Bold
+      fonts:
+        - asset: assets/fonts/Montserrat-Bold.ttf
+    - family: Montserrat-Regular
+      fonts:
+        - asset: assets/fonts/Montserrat-Regular.ttf
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/2.png"
+  adaptive_icon_background: "#FFFFFF"
